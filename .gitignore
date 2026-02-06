@@ -1,0 +1,8 @@
+__pycache__/  # Python-Bytecode-Cache ignorieren
+*.pyc  # Kompilierte Python-Dateien ignorieren
+.venv/  # Virtuelle Umgebung ignorieren
+venv/  # Alternative venv ignorieren
+*.log  # Logdateien ignorieren
+cases/**/processed/*.md  # Generierte Markdown-Dateien ignorieren
+cases/**/processed/summary.json  # Zusammenfassung ignorieren
+cases/**/outputs/extraction.json  # Extraktionsergebnis ignorieren

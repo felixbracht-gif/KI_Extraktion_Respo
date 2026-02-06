@@ -1,0 +1,18 @@
+[build-system]  # Build-System-Konfiguration
+requires = ["hatchling"]  # Build-Abhaengigkeit
+build-backend = "hatchling.build"  # Build-Backend
+
+[project]  # Projekt-Metadaten
+name = "extraktionsprojekt_rfp"  # Projektname
+version = "0.1.0"  # Startversion
+description = "Pipeline fuer RFP-Extraktion mit Docling und Instructor"  # Kurzbeschreibung
+readme = "README.md"  # README-Datei
+requires-python = ">=3.10"  # Minimale Python-Version
+dependencies = [  # Laufzeit-Abhaengigkeiten
+  "docling",  # Dokumentkonvertierung
+  "openai",  # OpenAI-Client (AzureOpenAI)
+  "instructor",  # Strukturierte Extraktion
+  "pydantic",  # Datenmodelle
+  "typing_extensions",  # Typ-Erweiterungen
+  "argparse",  # CLI-Parsing
+]  # Ende der Abhaengigkeiten

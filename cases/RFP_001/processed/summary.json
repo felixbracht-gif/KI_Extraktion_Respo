@@ -1,0 +1,120 @@
+{
+  "case_dir": "cases\\RFP_001",
+  "total_files": 14,
+  "processed_files": 0,
+  "failed_files": 14,
+  "files": [
+    {
+      "file_path": "cases\\RFP_001\\docs\\2026-OJS012-00035747-en.pdf",
+      "format": ".pdf",
+      "char_count": 0,
+      "table_count": 0,
+      "status": "failed",
+      "error": "'ConversionResult' object has no attribute 'export_to_markdown'"
+    },
+    {
+      "file_path": "cases\\RFP_001\\docs\\Annex 1 (Scope of Services) - Vulnerability Management (VM).docx",
+      "format": ".docx",
+      "char_count": 0,
+      "table_count": 0,
+      "status": "failed",
+      "error": "'ConversionResult' object has no attribute 'export_to_markdown'"
+    },
+    {
+      "file_path": "cases\\RFP_001\\docs\\Appendix 3 Price Matrix - Charges.xlsx",
+      "format": ".xlsx",
+      "char_count": 0,
+      "table_count": 0,
+      "status": "failed",
+      "error": "'ConversionResult' object has no attribute 'export_to_markdown'"
+    },
+    {
+      "file_path": "cases\\RFP_001\\docs\\Attachment 1 - Request to participate.docx",
+      "format": ".docx",
+      "char_count": 0,
+      "table_count": 0,
+      "status": "failed",
+      "error": "'ConversionResult' object has no attribute 'export_to_markdown'"
+    },
+    {
+      "file_path": "cases\\RFP_001\\docs\\Attachment 2 - Groups of economic operators submitting a joint request.docx",
+      "format": ".docx",
+      "char_count": 0,
+      "table_count": 0,
+      "status": "failed",
+      "error": "'ConversionResult' object has no attribute 'export_to_markdown'"
+    },
+    {
+      "file_path": "cases\\RFP_001\\docs\\Attachment 3 - Declaration of Commitment (template).docx",
+      "format": ".docx",
+      "char_count": 0,
+      "table_count": 0,
+      "status": "failed",
+      "error": "'ConversionResult' object has no attribute 'export_to_markdown'"
+    },
+    {
+      "file_path": "cases\\RFP_001\\docs\\Attachment 4 - Tender Letter.docx",
+      "format": ".docx",
+      "char_count": 0,
+      "table_count": 0,
+      "status": "failed",
+      "error": "'ConversionResult' object has no attribute 'export_to_markdown'"
+    },
+    {
+      "file_path": "cases\\RFP_001\\docs\\Attachment 5 - Deviations and reservations.docx",
+      "format": ".docx",
+      "char_count": 0,
+      "table_count": 0,
+      "status": "failed",
+      "error": "'ConversionResult' object has no attribute 'export_to_markdown'"
+    },
+    {
+      "file_path": "cases\\RFP_001\\docs\\Attachment 6 - Statement of Confidentiality.docx",
+      "format": ".docx",
+      "char_count": 0,
+      "table_count": 0,
+      "status": "failed",
+      "error": "'ConversionResult' object has no attribute 'export_to_markdown'"
+    },
+    {
+      "file_path": "cases\\RFP_001\\docs\\Attachment 7 (Contract Risk).xlsx",
+      "format": ".xlsx",
+      "char_count": 0,
+      "table_count": 0,
+      "status": "failed",
+      "error": "'ConversionResult' object has no attribute 'export_to_markdown'"
+    },
+    {
+      "file_path": "cases\\RFP_001\\docs\\ITT - Invitation to Tender.docx",
+      "format": ".docx",
+      "char_count": 0,
+      "table_count": 0,
+      "status": "failed",
+      "error": "'ConversionResult' object has no attribute 'export_to_markdown'"
+    },
+    {
+      "file_path": "cases\\RFP_001\\docs\\Norwegian Framework_Agreement.docx",
+      "format": ".docx",
+      "char_count": 0,
+      "table_count": 0,
+      "status": "failed",
+      "error": "'ConversionResult' object has no attribute 'export_to_markdown'"
+    },
+    {
+      "file_path": "cases\\RFP_001\\docs\\Sweden Framework_Agreement (Clean).docx",
+      "format": ".docx",
+      "char_count": 0,
+      "table_count": 0,
+      "status": "failed",
+      "error": "'ConversionResult' object has no attribute 'export_to_markdown'"
+    },
+    {
+      "file_path": "cases\\RFP_001\\docs\\Sweden Framework_Agreement (Markup).docx",
+      "format": ".docx",
+      "char_count": 0,
+      "table_count": 0,
+      "status": "failed",
+      "error": "'ConversionResult' object has no attribute 'export_to_markdown'"
+    }
+  ]
+}
